@@ -18,6 +18,7 @@
         <awaitility.version>3.1.6</awaitility.version>
         <testng.version>6.14.3</testng.version>
         <commons-codec.version>1.10</commons-codec.version>
+        <jackson.version>2.8.6</jackson.version>
     </properties>
 
     <developers>
@@ -108,6 +109,11 @@
             <scope>test</scope>
         </dependency>
 
+        <dependency>
+            <groupId>com.fasterxml.jackson.core</groupId>
+            <artifactId>jackson-databind</artifactId>
+            <version>${jackson.version}</version>
+        </dependency>
     </dependencies>
 
     <!--from here https://github.com/damianszczepanik/maven-cucumber-reporting-->

@@ -1,9 +1,12 @@
+package entities;
+
 /**
  * @author sensesnet <br />
  * Copyright 2019 Eshted LLC. All rights reserved.
  * <p>
- * TODO: add description
+ * Post details for creating new post
  */
-public class Qwqeq
+public class PostDetails
 {
+
 }

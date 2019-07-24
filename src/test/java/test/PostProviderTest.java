@@ -22,7 +22,7 @@ public class PostProviderTest extends PreCondition
     }
 
     @Test
-    public void perostNewEshtedPost()
+    public void publishPost()
     {
 
     }
