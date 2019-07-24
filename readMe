@@ -18,5 +18,5 @@ P. S. You can configure your own environment configuration (add/update in .bat f
             FIREFOX_LINUX
             FIREFOX_WINDOWS
 
-Example: How to start acceptance tests for Web Oropay-Merchant at http://mps2-dev-testers.mhd.local through Chrome browser
+Example: How to start tests through Chrome browser
          (mvn clear instal -Dbrowser.type=CHROME_WINDOWS)
