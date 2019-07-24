@@ -1,0 +1,9 @@
+target/
+bin/
+.idea/
+.metadata/
+.settings/
+*.iml
+*.classpath
+screenshots/
+report/**

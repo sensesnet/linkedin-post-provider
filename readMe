@@ -1,0 +1,59 @@
+Acceptance auto tests project for applications:
+- WEB Oropay customer;
+- WEB Oropay merchant;
+- WEB Oropay backoffice.
+
+**************************************************************************************
+P. S. You can configure your own environment configuration (add/update in .bat file)
+1) Web driver type:
+        -Dbrowser.type="PARAMETER"
+    available PARAMETER: chrome, phantom.
+    This parameter is corresponding to the name of the folder in the path config/web-driver/PARAMETER/web-driver-config.properties.
+    So you can create new available parameters creating appropriate properties-file containing one or more properties:
+        web.driver.root - directory that includes web drivers
+        web.driver.type - there is a list of available values
+            CHROME_LINUX_32
+            CHROME_LINUX_64
+            CHROME_WINDOWS
+            IE_32, IE_64
+            PHANTOMJS_LINUX_32
+            PHANTOMJS_LINUX_64
+            PHANTOMJS_WINDOWS
+            FIREFOX_LINUX
+            FIREFOX_WINDOWS
+
+2) Test environment:
+        -Denv="PARAMETER"
+    available PARAMETER:
+             DEV1:https://dev-test.mps.local;
+             DEV2:http://172.21.96.44;
+             DEV3:http://mps2-dev-testers.mhd.local;
+             localhost.
+
+    This parameter is corresponding to the name of the folder in the path config/environment/PARAMETER/environment-config.properties.
+    So you can create new available parameters creating appropriate properties-file containing one or more properties:
+        op.customer.url - url for Oropay customer application
+        op.merchant.url - url for Oropay merchant application
+        op.backoffice.url - url for Oropay admin application
+        op.mail.url - url for test mail service
+3) Test profile:
+       -P"PARAMETER"
+    available PARAMETER:
+             oropay-customer-full-regress-test;
+             oropay-merchant-full-regress-test;
+             oropay-backoffice-full-regress-test;
+             oropay-customer-acceptance-test;
+             oropay-merchant-acceptance-test;
+             oropay-backoffice-acceptance-test.
+
+    This parameter is corresponding to the tests suite for tests run .
+    So you can create new available parameters creating appropriate properties-file containing one or more properties:
+        oropay-customer-full-regress-test - full regression tests for WEB Oropay-Customer
+        oropay-merchant-full-regress-test - full regression tests for WEB Oropay-Merchant
+        oropay-backoffice-full-regress-test - full regression tests for WEB Oropay-Backoffice
+        oropay-customer-acceptance-regress-test - acceptance tests for WEB Oropay-Customer
+        oropay-merchant-acceptance-regress-test - acceptance tests for WEB Oropay-Merchant
+        oropay-backoffice-acceptance-regress-test - acceptance tests for WEB Oropay-Backoffice
+
+Example: How to start acceptance tests for Web Oropay-Merchant at http://mps2-dev-testers.mhd.local through Chrome browser
+         (mvn clear install -Poropay-merchant-acceptance-test-runner -Denv="DEV3" -Dbrowser.type=CHROME_WINDOWS)
