@@ -3,17 +3,17 @@ package page;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.PageFactory;
 import page.linkedin_pages.AuthenticationPage;
+import page.linkedin_pages.EshtedTechPostPage;
 import page.linkedin_pages.HomePage;
 import page.linkedin_pages.LandingPage;
 
 public class PageContainer
 {
 
-    private AuthenticationPage authenticationPage;
-
-    private LandingPage landingPage;
-
-    private HomePage homePage;
+    private static AuthenticationPage authenticationPage;
+    private static LandingPage landingPage;
+    private static HomePage homePage;
+    private static EshtedTechPostPage eshtedTechPostPage;
 
     public static AuthenticationPage getAuthenticationPage(WebDriver driver)
     {
@@ -43,5 +43,15 @@ public class PageContainer
             PageFactory.initElements(driver, homePage);
         }
         return homePage;
+    }
+
+    public static EshtedTechPostPage getEshtedTechPostPage(WebDriver driver)
+    {
+        if (eshtedTechPostPage == null)
+        {
+            eshtedTechPostPage = new EshtedTechPostPage();
+            PageFactory.initElements(driver, homePage);
+        }
+        return eshtedTechPostPage;
     }
 }

@@ -4,6 +4,8 @@ import org.testng.annotations.AfterClass;
 import org.testng.annotations.Test;
 import page.PreCondition;
 
+import java.io.IOException;
+
 /**
  * @author sensesnet <br />
  * Copyright 2019 Eshted LLC. All rights reserved.
@@ -13,12 +15,16 @@ import page.PreCondition;
 
 public class PostProviderTest extends PreCondition
 {
+
     @Test
-    public void createPost(String userType, String postType)
+    public void createPost() throws IOException
     {
         getLandingPage().loadPage();
         getLandingPage().goToAuthPage();
-        getAuthenticationPage().signInToLinkedin(userType);
+        getAuthenticationPage().signInToLinkedin();
+        getHomePage().goToEshtedTechPage();
+        getEshtedTechPostPage().createNewPost();
+        getHomePage().logout();
     }
 
     @Test

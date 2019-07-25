@@ -8,6 +8,6 @@ package util.json;
  */
 public class JSONConstants
 {
-    public final static String USER_PATH = "";
-    public final static String POST_PATH = "";
+    public final static String USER_PATH = "src//test//resources//dataFolder//posts.json";
+    public final static String POST_PATH = "src//test//resources//dataFolder//users.json";
 }

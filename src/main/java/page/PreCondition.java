@@ -3,6 +3,7 @@ package page;
 import driver.Driver;
 import org.apache.log4j.Logger;
 import page.linkedin_pages.AuthenticationPage;
+import page.linkedin_pages.EshtedTechPostPage;
 import page.linkedin_pages.HomePage;
 import page.linkedin_pages.LandingPage;
 
@@ -12,6 +13,7 @@ public class PreCondition extends PageContainer{
     private LandingPage landingPage;
     private AuthenticationPage authenticationPage;
     private HomePage homePage;
+    private EshtedTechPostPage eshtedTechPostPage;
 
     public LandingPage getLandingPage() {
         if (landingPage == null) {
@@ -34,5 +36,10 @@ public class PreCondition extends PageContainer{
         return homePage;
     }
 
-
+    public EshtedTechPostPage getEshtedTechPostPage() {
+        if (eshtedTechPostPage == null) {
+            eshtedTechPostPage = PageContainer.getEshtedTechPostPage(Driver.getWebDriver());
+        }
+        return eshtedTechPostPage;
+    }
 }

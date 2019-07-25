@@ -2,6 +2,7 @@ package page.linkedin_pages;
 
 import driver.Driver;
 import org.apache.log4j.Logger;
+import org.openqa.selenium.Dimension;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 
@@ -17,17 +18,18 @@ import static org.awaitility.Awaitility.given;
 public class LandingPage
 {
     private final Logger log = Logger.getLogger(AuthenticationPage.class);
-    public static final String URL = "https://www.linkedin.com/";
+    private static final String URL = "https://www.linkedin.com/";
 
     @FindBy(xpath = "//h2[text()='LinkedIn']")
-    public WebElement header;
+    private WebElement header;
 
     @FindBy(xpath = "//a[text()='Войти']")
-    public WebElement openAuthPageButton;
+    private WebElement openAuthPageButton;
 
     public void loadPage()
     {
         Driver.getWebDriver().get(URL);
+        Driver.getWebDriver().manage().window().setSize(new Dimension(1920, 1080));
         given().pollInSameThread().await().atMost(40, SECONDS).pollInterval(1, SECONDS)
                 .until(header::isDisplayed);
         log.info("[Step] Landing page " + URL + " is opened!");
