@@ -1,29 +1,29 @@
 {
-  "USER_0": {
+  "0": {
     "login":"volmab-all@yahoo.com",
     "password":"08754793"
   },
-  "USER_1": {
+  "1": {
     "login":"volmab-all@yahoo.com",
     "password":"08754793"
   },
-  "USER_2": {
+  "2": {
     "login":"volmab-one@yahoo.com",
     "password":"08754793"
   },
-  "USER_3": {
+  "3": {
     "login":"volmab-two@yahoo.com",
     "password":"08754793"
   },
-  "USER_4": {
+  "4": {
     "login":"volmab-ql@yahoo.com",
     "password":"08754793"
   },
-  "USER_5": {
+  "5": {
     "login":"kirill.dzegtyarev@gmail.com",
     "password":"Forever1202"
   },
-  "USER_6": {
+  "6": {
     "login":"info.yanush@yahoo.com",
     "password":"Qwert123"
   }
