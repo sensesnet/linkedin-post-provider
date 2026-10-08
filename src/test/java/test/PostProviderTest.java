@@ -28,6 +28,17 @@ public class PostProviderTest extends PreCondition
     }
 
     @Test
+    public void registrationPost() throws IOException
+    {
+        getLandingPage().loadPage();
+        getLandingPage().selectUzond();
+        getAuthenticationPage().signInToLinkedin();
+        getHomePage().goToEshtedTechPage();
+        getEshtedTechPostPage().createNewPost();
+        getHomePage().logout();
+    }
+
+    @Test
     public void publishPost()
     {
 
@@ -39,4 +50,3 @@ public class PostProviderTest extends PreCondition
 
     }
 }
-
